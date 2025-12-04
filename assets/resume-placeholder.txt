@@ -1,0 +1,18 @@
+# Resume Placeholder
+
+Please replace this file with your actual resume PDF.
+
+The resume should be named `resume.pdf` and placed in the `assets/` folder.
+
+You can create your resume using:
+- Microsoft Word or Google Docs (export as PDF)
+- LaTeX (recommended for technical resumes)
+- Online resume builders like Resume.io, Canva, or Overleaf
+
+Make sure your resume includes:
+- Contact information
+- Education
+- Skills
+- Projects (matching those on your portfolio)
+- Certifications
+- Any relevant work experience or internships
